@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-11-30 | [Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](./wallpaper/2026-11-30.jpg) 
+
 2026-11-29 | [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](./wallpaper/2026-11-29.jpg) 
 
 2026-11-27 | [Two wild tom turkeys (© davidsdodd/Getty Images)](./wallpaper/2026-11-27.jpg) 
@@ -56,6 +58,4 @@
 2026-11-01 | [St. Bartholomew's Cathedral in Frankfurt, Germany (© AlxeyPnferov/Getty Images)](./wallpaper/2026-11-01.jpg) 
 
 2026-10-31 | [Sandhill cranes, Bosque del Apache National Wildlife Refuge, New Mexico, USA (© Terry St.Louis/Getty Images)](./wallpaper/2026-10-31.jpg) 
-
-2026-10-30 | [Standing stones at Avebury in Wiltshire, England (© George W Johnson/Getty Images)](./wallpaper/2026-10-30.jpg) 
 
