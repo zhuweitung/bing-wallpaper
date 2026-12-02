@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-02 | [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](./wallpaper/2026-12-02.jpg) 
+
 2026-12-01 | [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](./wallpaper/2026-12-01.jpg) 
 
 2026-11-30 | [Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](./wallpaper/2026-11-30.jpg) 
@@ -56,6 +58,4 @@
 2026-11-03 | [Polar bear and cubs by Hudson Bay, Manitoba, Canada (© Danita Delimont/Adobe Stock)](./wallpaper/2026-11-03.jpg) 
 
 2026-11-02 | [Handmade baskets, Santa Fe, New Mexico (© Patrick Lane/Getty Images)](./wallpaper/2026-11-02.jpg) 
-
-2026-11-01 | [St. Bartholomew's Cathedral in Frankfurt, Germany (© AlxeyPnferov/Getty Images)](./wallpaper/2026-11-01.jpg) 
 
