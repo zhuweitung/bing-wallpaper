@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-04 | [Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](./wallpaper/2026-12-04.jpg) 
+
 2026-12-02 | [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](./wallpaper/2026-12-02.jpg) 
 
 2026-12-01 | [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](./wallpaper/2026-12-01.jpg) 
@@ -54,8 +56,4 @@
 2026-11-05 | [People rowing among colorful bald cypress, Xuancheng, Anhui, China (© Jackal Pan/Getty Images)](./wallpaper/2026-11-05.jpg) 
 
 2026-11-04 | [Lake Braies, Fanes‑Sennes‑Braies Nature Park, Dolomites, Italy (© leonid_tit/Getty Images)](./wallpaper/2026-11-04.jpg) 
-
-2026-11-03 | [Polar bear and cubs by Hudson Bay, Manitoba, Canada (© Danita Delimont/Adobe Stock)](./wallpaper/2026-11-03.jpg) 
-
-2026-11-02 | [Handmade baskets, Santa Fe, New Mexico (© Patrick Lane/Getty Images)](./wallpaper/2026-11-02.jpg) 
 
