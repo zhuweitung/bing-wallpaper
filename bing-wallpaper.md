@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-05 | [Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](./wallpaper/2026-12-05.jpg) 
+
 2026-12-04 | [Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](./wallpaper/2026-12-04.jpg) 
 
 2026-12-02 | [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](./wallpaper/2026-12-02.jpg) 
@@ -54,6 +56,4 @@
 2026-11-06 | [Wooden stile at a stone wall, Black Crag, Lake District, England (© Alex Treadway/Getty Images)](./wallpaper/2026-11-06.jpg) 
 
 2026-11-05 | [People rowing among colorful bald cypress, Xuancheng, Anhui, China (© Jackal Pan/Getty Images)](./wallpaper/2026-11-05.jpg) 
-
-2026-11-04 | [Lake Braies, Fanes‑Sennes‑Braies Nature Park, Dolomites, Italy (© leonid_tit/Getty Images)](./wallpaper/2026-11-04.jpg) 
 
