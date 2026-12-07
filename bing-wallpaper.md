@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-08 | [American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)](./wallpaper/2026-12-08.jpg) 
+
 2026-12-07 | [Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](./wallpaper/2026-12-07.jpg) 
 
 2026-12-06 | [Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)](./wallpaper/2026-12-06.jpg) 
@@ -54,6 +56,4 @@
 2026-11-09 | [Lanterns for Diwali, Mumbai, Maharashtra, India (© Dinodia Photo/Getty Images)](./wallpaper/2026-11-09.jpg) 
 
 2026-11-08 | [A bison in the grasslands of Theodore Roosevelt National Park, North Dakota (© Tandem Stock/Adobe Stock)](./wallpaper/2026-11-08.jpg) 
-
-2026-11-07 | [Bamboo forest, Pīpīwai Trail, Haleakalā National Park, Maui, Hawaii (© MNStudio/Getty Images)](./wallpaper/2026-11-07.jpg) 
 
