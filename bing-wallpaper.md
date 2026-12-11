@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-11 | [Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](./wallpaper/2026-12-11.jpg) 
+
 2026-12-10 | [Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](./wallpaper/2026-12-10.jpg) 
 
 2026-12-09 | [Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](./wallpaper/2026-12-09.jpg) 
@@ -54,6 +56,4 @@
 2026-11-12 | [American flags in a public park in upstate New York (© Matt Champlin/Getty Images)](./wallpaper/2026-11-12.jpg) 
 
 2026-11-11 | [Aerial view of Rose Island, The Bahamas (© Abstract Aerial Art/Getty Images)](./wallpaper/2026-11-11.jpg) 
-
-2026-11-10 | [Historic district of Triana, Seville, Spain (© Andrzej Rostek/Getty Images)](./wallpaper/2026-11-10.jpg) 
 
