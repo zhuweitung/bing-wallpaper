@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-14 | [Icelandic horses at sunset (© Jude Limage/Getty Images)](./wallpaper/2026-12-14.jpg) 
+
 2026-12-13 | [Poinsettia plant (© egiadone/Getty Images)](./wallpaper/2026-12-13.jpg) 
 
 2026-12-12 | [Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)](./wallpaper/2026-12-12.jpg) 
@@ -54,6 +56,4 @@
 2026-11-15 | [Victoria Harbour, Hong Kong, China (© Juan Romero/Cavan Images)](./wallpaper/2026-11-15.jpg) 
 
 2026-11-14 | [Abraham Lake in Alberta, Canada (© Guang Cao/Getty Images)](./wallpaper/2026-11-14.jpg) 
-
-2026-11-13 | [North Window, Arches National Park, Moab, Utah (© lightphoto/Getty Images)](./wallpaper/2026-11-13.jpg) 
 
