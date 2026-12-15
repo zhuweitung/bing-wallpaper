@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-15 | [Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](./wallpaper/2026-12-15.jpg) 
+
 2026-12-14 | [Icelandic horses at sunset (© Jude Limage/Getty Images)](./wallpaper/2026-12-14.jpg) 
 
 2026-12-13 | [Poinsettia plant (© egiadone/Getty Images)](./wallpaper/2026-12-13.jpg) 
@@ -54,6 +56,4 @@
 2026-11-16 | [Frozen azalea with red leaves (© avoferten/Shutterstock)](./wallpaper/2026-11-16.jpg) 
 
 2026-11-15 | [Victoria Harbour, Hong Kong, China (© Juan Romero/Cavan Images)](./wallpaper/2026-11-15.jpg) 
-
-2026-11-14 | [Abraham Lake in Alberta, Canada (© Guang Cao/Getty Images)](./wallpaper/2026-11-14.jpg) 
 
