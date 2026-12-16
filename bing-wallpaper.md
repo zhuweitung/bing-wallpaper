@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-17 | [Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)](./wallpaper/2026-12-17.jpg) 
+
 2026-12-16 | [Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](./wallpaper/2026-12-16.jpg) 
 
 2026-12-15 | [Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](./wallpaper/2026-12-15.jpg) 
@@ -54,6 +56,4 @@
 2026-11-18 | [Trail of the Cedars, Glacier National Park, Montana (© DBushue Photography/Getty Images)](./wallpaper/2026-11-18.jpg) 
 
 2026-11-17 | [Gila Cliff Dwellings National Monument, New Mexico (© Chiara Salvadori/Getty Images)](./wallpaper/2026-11-17.jpg) 
-
-2026-11-16 | [Frozen azalea with red leaves (© avoferten/Shutterstock)](./wallpaper/2026-11-16.jpg) 
 
