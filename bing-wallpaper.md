@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-19 | [Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](./wallpaper/2026-12-19.jpg) 
+
 2026-12-18 | [First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](./wallpaper/2026-12-18.jpg) 
 
 2026-12-17 | [Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)](./wallpaper/2026-12-17.jpg) 
@@ -54,6 +56,4 @@
 2026-11-20 | [The "Body of Knowledge" sculpture by Jaume Plensa at Goethe University in Frankfurt, Germany (© Todamo/Shutterstock)](./wallpaper/2026-11-20.jpg) 
 
 2026-11-19 | [Pair of barn owls (© Zahoor Salmi/Getty Images)](./wallpaper/2026-11-19.jpg) 
-
-2026-11-18 | [Trail of the Cedars, Glacier National Park, Montana (© DBushue Photography/Getty Images)](./wallpaper/2026-11-18.jpg) 
 
