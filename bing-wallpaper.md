@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-20 | [Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](./wallpaper/2026-12-20.jpg) 
+
 2026-12-19 | [Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](./wallpaper/2026-12-19.jpg) 
 
 2026-12-18 | [First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](./wallpaper/2026-12-18.jpg) 
@@ -54,6 +56,4 @@
 2026-11-21 | [Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)](./wallpaper/2026-11-21.jpg) 
 
 2026-11-20 | [The "Body of Knowledge" sculpture by Jaume Plensa at Goethe University in Frankfurt, Germany (© Todamo/Shutterstock)](./wallpaper/2026-11-20.jpg) 
-
-2026-11-19 | [Pair of barn owls (© Zahoor Salmi/Getty Images)](./wallpaper/2026-11-19.jpg) 
 
