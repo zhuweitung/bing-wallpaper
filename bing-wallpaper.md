@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-23 | [Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](./wallpaper/2026-12-23.jpg) 
+
 2026-12-22 | [The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](./wallpaper/2026-12-22.jpg) 
 
 2026-12-21 | [Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](./wallpaper/2026-12-21.jpg) 
@@ -54,6 +56,4 @@
 2026-11-24 | [Fiddlehead fern (© Reza Saputra/Getty Images)](./wallpaper/2026-11-24.jpg) 
 
 2026-11-23 | [The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)](./wallpaper/2026-11-23.jpg) 
-
-2026-11-22 | [Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)](./wallpaper/2026-11-22.jpg) 
 
