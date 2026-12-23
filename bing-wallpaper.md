@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-24 | [The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](./wallpaper/2026-12-24.jpg) 
+
 2026-12-23 | [Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](./wallpaper/2026-12-23.jpg) 
 
 2026-12-22 | [The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](./wallpaper/2026-12-22.jpg) 
@@ -54,6 +56,4 @@
 2026-11-25 | [Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)](./wallpaper/2026-11-25.jpg) 
 
 2026-11-24 | [Fiddlehead fern (© Reza Saputra/Getty Images)](./wallpaper/2026-11-24.jpg) 
-
-2026-11-23 | [The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)](./wallpaper/2026-11-23.jpg) 
 
