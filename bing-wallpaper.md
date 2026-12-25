@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-26 | [Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](./wallpaper/2026-12-26.jpg) 
+
 2026-12-25 | [Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](./wallpaper/2026-12-25.jpg) 
 
 2026-12-24 | [The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](./wallpaper/2026-12-24.jpg) 
@@ -54,6 +56,4 @@
 2026-11-27 | [Two wild tom turkeys (© davidsdodd/Getty Images)](./wallpaper/2026-11-27.jpg) 
 
 2026-11-26 | [Sunset Point, Bryce Canyon National Park, Utah (© Colin D. Young/Alamy)](./wallpaper/2026-11-26.jpg) 
-
-2026-11-25 | [Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)](./wallpaper/2026-11-25.jpg) 
 
