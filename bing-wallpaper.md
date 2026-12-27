@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-28 | [Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](./wallpaper/2026-12-28.jpg) 
+
 2026-12-27 | [Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)](./wallpaper/2026-12-27.jpg) 
 
 2026-12-26 | [Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](./wallpaper/2026-12-26.jpg) 
@@ -54,6 +56,4 @@
 2026-11-30 | [Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](./wallpaper/2026-11-30.jpg) 
 
 2026-11-29 | [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](./wallpaper/2026-11-29.jpg) 
-
-2026-11-27 | [Two wild tom turkeys (© davidsdodd/Getty Images)](./wallpaper/2026-11-27.jpg) 
 
