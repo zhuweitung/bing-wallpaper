@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-30 | [Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](./wallpaper/2026-12-30.jpg) 
+
 2026-12-29 | [Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](./wallpaper/2026-12-29.jpg) 
 
 2026-12-28 | [Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](./wallpaper/2026-12-28.jpg) 
@@ -56,6 +58,4 @@
 2026-12-01 | [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](./wallpaper/2026-12-01.jpg) 
 
 2026-11-30 | [Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](./wallpaper/2026-11-30.jpg) 
-
-2026-11-29 | [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](./wallpaper/2026-11-29.jpg) 
 
