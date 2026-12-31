@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2027-01-01 | [Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](./wallpaper/2027-01-01.jpg) 
+
 2026-12-31 | [Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](./wallpaper/2026-12-31.jpg) 
 
 2026-12-30 | [Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)](./wallpaper/2026-12-30.jpg) 
@@ -56,6 +58,4 @@
 2026-12-04 | [Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](./wallpaper/2026-12-04.jpg) 
 
 2026-12-02 | [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](./wallpaper/2026-12-02.jpg) 
-
-2026-12-01 | [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](./wallpaper/2026-12-01.jpg) 
 
