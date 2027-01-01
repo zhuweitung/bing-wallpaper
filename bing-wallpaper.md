@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2027-01-02 | [Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](./wallpaper/2027-01-02.jpg) 
+
 2027-01-01 | [Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](./wallpaper/2027-01-01.jpg) 
 
 2026-12-31 | [Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](./wallpaper/2026-12-31.jpg) 
@@ -56,6 +58,4 @@
 2026-12-05 | [Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](./wallpaper/2026-12-05.jpg) 
 
 2026-12-04 | [Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](./wallpaper/2026-12-04.jpg) 
-
-2026-12-02 | [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](./wallpaper/2026-12-02.jpg) 
 
